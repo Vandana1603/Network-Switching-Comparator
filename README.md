@@ -3,29 +3,28 @@ The Interactive Network Switching Comparator is a Java-based simulation tool tha
 
 The application allows users to input network parameters such as bandwidth, propagation delay, packet size, and number of links. The simulator then calculates and compares the total transmission time for both switching methods and determines which technique performs better under the given conditions.
 
-Technologies Used
+# Technologies Used
 
-Programming Language
+Programming Language:Java
 
-Java
+Libraries:
 
-Libraries / Frameworks
+1.Java Swing (GUI)
 
-Java Swing (GUI)
+2.AWT (Graphical components)
 
-AWT (Graphical components)
 
 This simulator helps us visualize:
 
-Differences between Circuit Switching and Packet Switching.
+1.Differences between Circuit Switching and Packet Switching.
 
-Effects of network parameters on transmission time.
+2.Effects of network parameters on transmission time.
 
-Real-world networking behaviors such as packet pipelining.
+3.Real-world networking behaviors such as packet pipelining.
 
 
-<img width="804" height="591" alt="Screenshot 2026-03-08 201728" src="https://github.com/user-attachments/assets/a0dcf605-a832-4020-977a-fdbf09121a29" />
+<img width="790" height="591" alt="Screenshot 2026-03-08 201728" src="https://github.com/user-attachments/assets/a0dcf605-a832-4020-977a-fdbf09121a29" />
 
-<img width="898" height="739" alt="Screenshot 2026-03-08 201831" src="https://github.com/user-attachments/assets/55739ff8-2e6f-4eb9-879b-62383fce683c" />
+<img width="790" height="591" alt="Screenshot 2026-03-08 201831" src="https://github.com/user-attachments/assets/55739ff8-2e6f-4eb9-879b-62383fce683c" />
 
 
